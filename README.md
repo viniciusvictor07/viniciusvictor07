@@ -4,7 +4,7 @@ Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicaç�
 
 🚀 **Projetos em destaque:**
 
-- **[GameBacklog](https://github.com/viniciusvictor07)** *(Java • Spring Boot • MySQL • Angular)*: Aplicação full-stack para organização e acompanhamento de jogos. Estruturada em camadas (`Controller`, `Service`, `Repository`), com DTOs, validação de entrada e tratamento global de exceções.
+- **[GameBacklog](https://github.com/viniciusvictor07/game_backlog)** *(Java • Spring Boot • MySQL • Angular)*: Aplicação full-stack para organização e acompanhamento de jogos. Estruturada em camadas (`Controller`, `Service`, `Repository`), com DTOs, validação de entrada e tratamento global de exceções.
 - **Sistema de Gestão para Oficina** *(Java • Spring Boot • JPA • Lombok)*: API back-end focada em modelagem de entidades, relacionamento entre dados e regras de negócio.
 
 🤖 **Fluxo com IA & Engenharia:**
