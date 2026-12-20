@@ -4,7 +4,6 @@ Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicaç�
 
 🚀 **Projetos em destaque:**
 * **[Sistema de Gestão de Oficina](https://github.com/viniciusvictor07/oficina_manutencao_springboot)** *(Java • Spring Boot • Spring Data JPA • MySQL)*: API REST em desenvolvimento (MVP) para gestão de oficina mecânica (clientes, veículos e ordens de serviço), estruturada em camadas com DTOs, validação de entrada e foco em segurança.
-
 - **[GameBacklog](https://github.com/viniciusvictor07/game_backlog)** *(Java • Spring Boot • MySQL • Angular)*: Aplicação full-stack para organização e acompanhamento de jogos. Estruturada em camadas (`Controller`, `Service`, `Repository`), com DTOs, validação de entrada e tratamento global de exceções.
 
 
