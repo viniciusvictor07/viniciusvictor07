@@ -1,11 +1,16 @@
 # Olá, eu sou o Vinícius Victor! 👋
 
-Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicações **Full-stack** através da integração de APIs RESTful com interfaces em **Angular** e **MySQL**. Meu foco é entender sistemas de ponta a ponta: modelagem relacional, regras de negócio, arquitetura limpa e fluxo completo de dados.
+Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicações **Full-stack** através da integração de APIs RESTful com interfaces em **Angular** e bancos relacionais (**MySQL / PostgreSQL**). Meu foco é entender sistemas de ponta a ponta: modelagem de dados, regras de negócio, arquitetura limpa e **desenvolvimento acelerado por IA** — usando agentes e LLMs para escalar produtividade sem abrir mão de revisão técnica e domínio do fluxo.
 
 🚀 **Projetos em destaque:**
 
 - **[GameBacklog](https://github.com/viniciusvictor07)** *(Java • Spring Boot • MySQL • Angular)*: Aplicação full-stack para organização e acompanhamento de jogos. Estruturada em camadas (`Controller`, `Service`, `Repository`), com DTOs, validação de entrada e tratamento global de exceções.
 - **Sistema de Gestão para Oficina** *(Java • Spring Boot • JPA • Lombok)*: API back-end focada em modelagem de entidades, relacionamento entre dados e regras de negócio.
+
+🤖 **Fluxo com IA & Engenharia:**
+
+- **Engenharia de Prompt & Agentes:** Uso estruturado de LLMs (**Claude**, **Gemini**) e agentes de IDE (**Antigravity**, **Cline**) para arquitetura de sistemas, validação de regras de negócio, refatoração e depuração.
+- **Foco em Qualidade:** Revisão crítica de código gerado, entendimento do fluxo de dados e documentação técnica no **Obsidian**.
 
 🛠 **Tecnologias e Ferramentas:**
 
@@ -28,6 +33,15 @@ Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicaç�
 **Banco de Dados**
 <p>
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+**IA & Agentes**
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity_IDE-111827?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cline-0F172A?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 **Ferramentas & Ambiente**
@@ -37,6 +51,7 @@ Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicaç�
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
 </p>
 
 📫 **Como me encontrar:**
