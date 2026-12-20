@@ -3,7 +3,7 @@
 Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicações **Full-stack** através da integração de APIs RESTful com interfaces em **Angular** e bancos relacionais (**MySQL / PostgreSQL**). Meu foco é entender sistemas de ponta a ponta: modelagem de dados, regras de negócio, arquitetura limpa e **desenvolvimento acelerado por IA** — usando agentes e LLMs para escalar produtividade sem abrir mão de revisão técnica e domínio do fluxo.
 
 🚀 **Projetos em destaque:**
-* **[Sistema de Gestão de Oficina](https://www.google.com/search?q=https://github.com/viniciusvictor07/oficina_manutencao_springboot)** *(Java • Spring Boot • Spring Data JPA • MySQL)*: API REST em desenvolvimento (MVP) para gestão de oficina mecânica (clientes, veículos e ordens de serviço), estruturada em camadas com DTOs, validação de entrada e foco em segurança.
+* **[Sistema de Gestão de Oficina](https://github.com/viniciusvictor07/oficina_manutencao_springboot)** *(Java • Spring Boot • Spring Data JPA • MySQL)*: API REST em desenvolvimento (MVP) para gestão de oficina mecânica (clientes, veículos e ordens de serviço), estruturada em camadas com DTOs, validação de entrada e foco em segurança.
 
 - **[GameBacklog](https://github.com/viniciusvictor07/game_backlog)** *(Java • Spring Boot • MySQL • Angular)*: Aplicação full-stack para organização e acompanhamento de jogos. Estruturada em camadas (`Controller`, `Service`, `Repository`), com DTOs, validação de entrada e tratamento global de exceções.
 
