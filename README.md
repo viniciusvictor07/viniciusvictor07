@@ -59,4 +59,4 @@ Desenvolvedor focado em **Back-end com ecossistema Java**, construindo aplicaç�
 - **LinkedIn:** [in/viniciusvictor-dev](https://linkedin.com/in/viniciusvictor-dev)
 - **E-mail:** [viniciusvictordev@gmail.com](mailto:viniciusvictordev@gmail.com)
 - **GitHub:** [github.com/viniciusvictor07](https://github.com/viniciusvictor07)
-- **Localização:** Maceió, AL (disponível para estágio presencial ou remoto)
+- **Localização:** Maceió, AL 
